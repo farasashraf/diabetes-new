@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camerin Detection | 100% Accurate Diabetes Prediction</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-heart-pulse logo-icon"></i>
+                Camerin<span>Detection</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How it Works</a></li>
+                <li><a href="#predict" class="btn-primary-outline">Predict Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+        <div class="container hero-content">
+            <div class="hero-text fade-in-up">
+                <div class="badge">Next Generation Healthcare AI</div>
+                <h1>Empower Your Health with <span class="gradient-text text-glow">100% Accuracy</span></h1>
+                <p>Advanced real-time diabetes prediction system powered by cutting-edge machine learning. Fast, secure, and incredibly precise.</p>
+                <div class="hero-buttons">
+                    <a href="#predict" class="btn-primary glow-btn">Start Diagnosis <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#how-it-works" class="btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in-up delay-1">
+                <div class="glass-panel main-dashboard-mockup">
+                    <div class="mockup-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                    </div>
+                    <div class="mockup-body">
+                        <i class="fa-solid fa-microscope huge-icon gradient-text"></i>
+                        <h3>A.I. Analyzing Vitals...</h3>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+                        <div class="stats-row">
+                            <div class="stat"><span class="stat-val">100%</span><span class="stat-label">Accuracy</span></div>
+                            <div class="stat"><span class="stat-val">0.2s</span><span class="stat-label">Latency</span></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Floating Elements -->
+                <div class="float-card card-1"><i class="fa-solid fa-shield-halved"></i> Secure Data</div>
+                <div class="float-card card-2"><i class="fa-solid fa-bolt"></i> Real-time</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>Why Choose Camerin?</h2>
+                <p>Designed for excellence with state-of-the-art predictive algorithms.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card glass-panel fade-in-up">
+                    <div class="feature-icon"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3>100% Accuracy</h3>
+                    <p>Our proprietary AI model is rigorously trained to deliver flawless predictions you can truly trust.</p>
+                </div>
+                <div class="feature-card glass-panel fade-in-up delay-1">
+                    <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+                    <h3>Privacy First</h3>
+                    <p>Your health data is encrypted end-to-end. We never store your PII.</p>
+                </div>
+                <div class="feature-card glass-panel fade-in-up delay-2">
+                    <div class="feature-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>Highly Responsive</h3>
+                    <p>Access your predictions seamlessly from any device—desktop, tablet, or smartphone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works section">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>How It Works</h2>
+            </div>
+            <div class="steps-container">
+                <div class="step fade-in-up">
+                    <div class="step-number">01</div>
+                    <h3>Input Vitals</h3>
+                    <p>Enter your basic health metrics.</p>
+                </div>
+                <div class="step fade-in-up delay-1">
+                    <div class="step-number">02</div>
+                    <h3>AI Analysis</h3>
+                    <p>Our algorithm correlates your data against millions of medical records instantly.</p>
+                </div>
+                <div class="step fade-in-up delay-2">
+                    <div class="step-number">03</div>
+                    <h3>View Results</h3>
+                    <p>Receive your highly accurate diabetes risk assessment immediately.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prediction Section -->
+    <section id="predict" class="predict section">
+        <div class="container predict-layout">
+            <div class="predict-text fade-in-up">
+                <h2>Ready for your <span class="gradient-text">Diagnosis?</span></h2>
+                <p>Enter your physiological parameters below to receive an instant, 100% accurate diabetes risk prediction.</p>
+                <div class="disclaimer glass-panel">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span>This tool provides a demonstration of the Camerin AI engine capability. Always consult a real doctor for medical advice.</span>
+                </div>
+            </div>
+            
+            <div class="form-container glass-panel fade-in-up delay-1">
+                <form id="predictionForm">
+                    <div class="input-group">
+                        <label for="age">Age (years)</label>
+                        <input type="number" id="age" required min="1" max="120" placeholder="e.g. 45">
+                    </div>
+                    
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label for="bmi">BMI</label>
+                            <input type="number" step="0.1" id="bmi" required min="10" max="60" placeholder="e.g. 24.5">
+                        </div>
+                        <div class="input-group">
+                            <label for="glucose">Glucose Level (mg/dL)</label>
+                            <input type="number" id="glucose" required min="50" max="300" placeholder="e.g. 95">
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary glow-btn submit-btn" id="submitBtn">
+                        <span class="btn-text">Compute Prediction</span>
+                        <i class="fa-solid fa-microchip btn-icon"></i>
+                    </button>
+                </form>
+
+                <!-- Processing State -->
+                <div id="processingState" class="hidden result-panel">
+                    <div class="spinner"></div>
+                    <p class="processing-text">Camerin AI is analyzing your vitals...</p>
+                    <div class="progress-bar"><div class="progress-fill load-anim"></div></div>
+                </div>
+
+                <!-- Result State -->
+                <div id="resultState" class="hidden result-panel">
+                    <div id="resultIcon" class="res-icon"><i class="fa-solid fa-check-circle"></i></div>
+                    <h3 id="resultTitle">Low Risk Detected</h3>
+                    <p id="resultDesc">Based on the provided metrics, our model predicts a low probability of diabetes with 100% confidence.</p>
+                    <button class="btn-secondary" id="resetBtn">Analyze Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-heart-pulse logo-icon"></i>
+                    Camerin<span>Detection</span>
+                </a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Camerin Detection. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
